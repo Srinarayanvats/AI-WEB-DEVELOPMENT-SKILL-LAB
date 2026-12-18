@@ -1,0 +1,6 @@
+{
+  "name": "ReachOut AI",
+  "description": "Cold Email and LinkedIn DM Writer in Kotlin and Jetpack Compose (Material 3) with a live interactive mobile simulator and full Android project export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
